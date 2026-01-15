@@ -1,0 +1,184 @@
+<<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soto Betawi Modern</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #138b71, #c68642);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 48px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #8b4513;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #c68642;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #8b4513;
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        footer {
+            background-color: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Soto Betawi Modern</h1>
+    <p>Perpaduan Cita Rasa Tradisional & Sentuhan Modern</p>
+</header>
+
+<nav>
+    <a href="#about">Tentang</a>
+    <a href="#bahan">Bahan</a>
+    <a href="#cara">Cara Membuat</a>
+</nav>
+
+<div class="container">
+
+    <!-- Tentang -->
+    <section id="about">
+        <div class="section-title">
+            <h2>Tentang Soto Betawi</h2>
+        </div>
+        <div class="about">
+            <p>
+                Soto Betawi modern adalah inovasi dari soto khas Jakarta dengan
+                tampilan lebih menarik dan penyajian kekinian. Kuahnya tetap
+                gurih dari santan atau susu, dipadukan dengan daging sapi empuk
+                dan rempah pilihan.
+            </p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Soto_Betawi.jpg" alt="Soto Betawi">
+        </div>
+    </section>
+
+    <!-- Bahan -->
+    <section id="bahan">
+        <div class="section-title">
+            <h2>Bahan Utama</h2>
+        </div>
+        <div class="card-container">
+            <div class="card">🥩 Daging sapi premium</div>
+            <div class="card">🥥 Santan / susu cair</div>
+            <div class="card">🧄 Bawang merah & bawang putih</div>
+            <div class="card">🌿 Rempah pilihan</div>
+        </div>
+    </section>
+
+    <!-- Cara -->
+    <section id="cara">
+        <div class="section-title">
+            <h2>Cara Membuat</h2>
+        </div>
+        <div class="card-container">
+            <div class="card">1. Rebus daging hingga empuk</div>
+            <div class="card">2. Tumis bumbu sampai harum</div>
+            <div class="card">3. Campur bumbu & kuah</div>
+            <div class="card">4. Sajikan dengan emping & sambal</div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Soto Betawi Modern | Website HTML</p>
+</footer>
+
+</body>
+</html>
